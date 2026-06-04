@@ -1,4 +1,4 @@
-# RigForge
+# FORGEAPC
 
 A PC part-picker web app: pick a use case and budget, get a scored, compatibility-checked,
 auto-assembled build. Includes a built-in catalog with real GPU board-partner variants and
